@@ -1,0 +1,32 @@
+{
+  "assets/mile-bev-00.png": {
+    "sha256": "1536ed699b7723f3fe44b9cbdf9b06c193481741b83d4e67927f352e05baaa0d",
+    "origin": "Actual accepted feedback smoke capture",
+    "kind": "Decoded learned BEV prediction from MILE native rollout"
+  },
+  "assets/mile-bev-05.png": {
+    "sha256": "d4108655a618fbefa6164ec07bcafeaeaab625cc220fb2f1f418607d5c74ba62",
+    "origin": "Actual accepted feedback smoke capture",
+    "kind": "Decoded learned BEV prediction from MILE native rollout"
+  },
+  "assets/openvla-libero-end.png": {
+    "sha256": "e5af6fe373bd670909b72d725be3d0b551af0439d450102dafc2688806bf61d4",
+    "origin": "Actual accepted feedback smoke capture",
+    "kind": "Native LIBERO camera observation from CPU OSMesa renderer"
+  },
+  "assets/openvla-libero-start.png": {
+    "sha256": "da506f4e5e19966c6dea8a954483d4064c145d8cccb8847629b6715f5b903d59",
+    "origin": "Actual accepted feedback smoke capture",
+    "kind": "Native LIBERO camera observation from CPU OSMesa renderer"
+  },
+  "assets/pi05-libero-end.png": {
+    "sha256": "7cd047fe34053b447bf7881423c3322af4f95ac6ab3bc4c0dbc8e3e7e3b7bf6a",
+    "origin": "Actual accepted feedback smoke capture",
+    "kind": "Native LIBERO camera observation from CPU OSMesa renderer"
+  },
+  "assets/pi05-libero-start.png": {
+    "sha256": "937e68f5404c957379db8b0415014ab281d447188ce9446250e7faa57080b8ab",
+    "origin": "Actual accepted feedback smoke capture",
+    "kind": "Native LIBERO camera observation from CPU OSMesa renderer"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "cases": {
+    "mile-rssm": {
+      "result": {
+        "status": "SMOKE_PASS",
+        "category": "action_worldmodel",
+        "pair": "MILE native actor + MILE RSSM",
+        "device_family": "AMD Instinct",
+        "backend": "ROCm",
+        "visible_gpus": 1,
+        "steps": 6,
+        "actor_action_matches_transition": true,
+        "consecutive_latent_feedback_exact": true,
+        "finite_gpu_actions_states": true,
+        "action_conditioning_probe": {
+          "steering": [
+            -0.5,
+            0.5
+          ],
+          "identical_initial_state_and_noise": true,
+          "max_latent_difference": 25.17516326904297
+        },
+        "input": "Publisher demo GIF repeated for native context, diagnostic vehicle inputs and nominal geometry",
+        "scope": "Native learned latent imagination loop; no physical driving or task-success result"
+      },
+      "adapter": "recipes/worldmodel/mile_native_loop.py",
+      "adapter_sha256": "8ec18eac186430a4be6546a202bc7e3ca121c8b4b161961924b056e03883146a"
+    },
+    "openvla-libero": {
+      "result": {
+        "status": "SMOKE_PASS",
+        "category": "action_simulator",
+        "pair": "OpenVLA + LIBERO",
+        "device_family": "AMD Instinct",
+        "policy_backend": "ROCm",
+        "physics_backend": "MuJoCo CPU",
+        "render_backend": "OSMesa CPU",
+        "task_suite": "libero_spatial",
+        "task_id": 0,
+        "initial_state": 0,
+        "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "seed": 7,
+        "environment_seed": 0,
+        "settle_steps": 10,
+        "policy_steps": 3,
+        "checkpoint_scope": "Full merged checkpoint from prior three-update native LIBERO adaptation; not a task-quality baseline",
+        "normalization_key": "libero_spatial_no_noops",
+        "center_crop": false,
+        "attention": "eager",
+        "precision": "bfloat16",
+        "strict_loading_info": {
+          "missing_keys": [],
+          "unexpected_keys": [],
+          "mismatched_keys": [],
+          "error_msgs": []
+        },
+        "generated_new_tokens": [
+          7,
+          7,
+          7
+        ],
+        "gpu_generation_calls": 3,
+        "distinct_policy_pixel_inputs": 3,
+        "feedback_observations_new": true,
+        "actions_finite": true,
+        "state_changes": [
+          0.0006559049529245332,
+          0.0009122457953909275,
+          0.0012484457765447043
+        ],
+        "native_done_observed": false,
+        "task_success_evaluation": "NOT_RUN",
+        "performance_benchmark": "NOT_RUN",
+        "local_policy_service_stopped": true
+      },
+      "adapter_sha256": {
+        "recipes/simulator/openvla_server.py": "d186c27c72624dd0f0541112e8c41680842217267a48fe99fcec0958053165f5",
+        "recipes/simulator/openvla_libero_client.py": "a089d38f405a3dbfb12d94350968869f287fc17089d7e2d3cc6caf9ced2a0573",
+        "tools/run_feedback.py": "a9c25e8f1673989eae4551783f54534f9cac5f9183fba6ac0c125f46ab2ecb8b"
+      }
+    },
+    "pi05-libero": {
+      "result": {
+        "status": "SMOKE_PASS",
+        "category": "action_simulator",
+        "pair": "pi0.5 + LIBERO",
+        "device_family": "AMD Instinct",
+        "policy_backend": "ROCm",
+        "strict_checkpoint_load": true,
+        "parameters_on_gpu": true,
+        "physics_backend": "MuJoCo CPU",
+        "render_backend": "OSMesa CPU",
+        "task_suite": "libero_spatial",
+        "task_id": 0,
+        "initial_state": 0,
+        "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "seed": 7,
+        "settle_steps": 10,
+        "policy_replans": 3,
+        "executed_steps": 15,
+        "action_chunk_shape": [
+          10,
+          7
+        ],
+        "executed_chunk_prefix": 5,
+        "denoising_steps": 10,
+        "checkpoint_scope": "Prior three-update native LIBERO adaptation; not a task-quality baseline",
+        "distinct_feedback_requests": 3,
+        "finite_actions_states": true,
+        "max_state_change": 0.01011839746157803,
+        "native_done_observed": false,
+        "task_success_evaluation": "NOT_RUN",
+        "performance_benchmark": "NOT_RUN",
+        "local_policy_service_stopped": true
+      },
+      "adapter_sha256": {
+        "recipes/simulator/pi05_server.py": "d2c960e3d606186b8fadaa734b76c3132bf4f060f76bb650a3abff7b3aedf71d",
+        "recipes/simulator/pi05_libero_client.py": "2db0dd0338522eb103c2e62d92d32836474957cb38c2a3ece2f08d719cac5bf6",
+        "tools/run_feedback.py": "a9c25e8f1673989eae4551783f54534f9cac5f9183fba6ac0c125f46ab2ecb8b"
+      }
+    }
+  }
+}

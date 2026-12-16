@@ -1,0 +1,14 @@
+{
+  "policies": {
+    "path": "components/policies",
+    "commit": "52095d0b90e3273343753f164acf73109d149eea"
+  },
+  "simulators": {
+    "path": "components/simulators",
+    "commit": "2e9fabc8e5c93cf959493cc692507610e4cc421f"
+  },
+  "worldmodels": {
+    "path": "components/worldmodels",
+    "commit": "d6dba6991cb8a7065bf1449a4ccbb7b3d3ee2a08"
+  }
+}

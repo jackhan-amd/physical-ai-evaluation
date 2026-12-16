@@ -1,0 +1,19 @@
+# External licenses
+
+The repository's MIT license covers its orchestration code and documentation.
+The three component submodules retain their own license notices. Their source,
+checkpoint and dataset terms remain separate from ours.
+
+| Dependency | Pinned source or notice |
+|---|---|
+| Policy component | [Notices](components/policies/LICENSES.md) |
+| Simulator component | [Notices](components/simulators/LICENSES.md) |
+| World-model component | [Notices](components/worldmodels/LICENSES.md) |
+| LIBERO | [Native source and license](https://github.com/Lifelong-Robot-Learning/LIBERO/tree/f78abd68ee283de9f9be3c8f7e2a9ad60246e95c) |
+| OpenVLA integration | [Pinned native evaluation code](https://github.com/openvla/openvla/tree/c8f03f48af692657d3060c19588038c7220e9af9/experiments/robot/libero) |
+| OpenPI integration | [Pinned native LIBERO example](https://github.com/Physical-Intelligence/openpi/tree/215abfb217dbac7d5f1273282331b9b1866c0479/examples/libero) |
+| MILE integration | [Publisher license](components/worldmodels/licenses/mile-LICENSE) |
+
+Adapters import native implementations from acquired checkouts. No checkpoint,
+dataset, simulator binary or Python environment is redistributed. Generated
+captures retain the applicable model and environment asset terms.
