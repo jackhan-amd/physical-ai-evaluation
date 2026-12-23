@@ -15,6 +15,17 @@ matrix. All three feedback checks passed. See the [results](docs/results.md) for
 measured checks and actual captures. Task-success rates and throughput were not
 measured.
 
+## Robotics on ROCm series
+
+[Project overview and workflow](https://jackhan-amd.github.io/robotics/)
+
+| Repository | Scope |
+|---|---|
+| [robotics-simulators](https://github.com/jackhan-amd/robotics-simulators) | GPU physics, rendering and environment scaling |
+| [robotics-policies](https://github.com/jackhan-amd/robotics-policies) | Robot and driving policy inference, serving and fine-tuning |
+| [robotics-worldmodels](https://github.com/jackhan-amd/robotics-worldmodels) | Future-observation and latent-state prediction |
+| [robotics-evaluation](https://github.com/jackhan-amd/robotics-evaluation) | Action-to-environment feedback checks with pinned components |
+
 ## Component submodules
 
 ```bash
