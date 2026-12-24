@@ -23,8 +23,13 @@
         "input": "Publisher demo GIF repeated for native context, diagnostic vehicle inputs and nominal geometry",
         "scope": "Native learned latent imagination loop; no physical driving or task-success result"
       },
-      "adapter": "recipes/worldmodel/mile_native_loop.py",
-      "adapter_sha256": "8ec18eac186430a4be6546a202bc7e3ca121c8b4b161961924b056e03883146a"
+      "adapter": "recipes/driving/mile-rssm/evaluation/mile_native_loop.py",
+      "adapter_sha256": "d76db27d71cbf572852eca4c01faf54aad3b244cfd7873f070d9a20b6bf8e042",
+      "original_execution_adapter_sha256": "8ec18eac186430a4be6546a202bc7e3ca121c8b4b161961924b056e03883146a",
+      "relocation_review": {
+        "scope": "Repository path updates; native model calls and workload parameters retained",
+        "gpu_rerun": false
+      }
     },
     "openvla-libero": {
       "result": {
@@ -74,9 +79,18 @@
         "local_policy_service_stopped": true
       },
       "adapter_sha256": {
-        "recipes/simulator/openvla_server.py": "d186c27c72624dd0f0541112e8c41680842217267a48fe99fcec0958053165f5",
-        "recipes/simulator/openvla_libero_client.py": "a089d38f405a3dbfb12d94350968869f287fc17089d7e2d3cc6caf9ced2a0573",
+        "recipes/robotics/openvla-libero/serving/openvla_server.py": "d186c27c72624dd0f0541112e8c41680842217267a48fe99fcec0958053165f5",
+        "recipes/robotics/openvla-libero/evaluation/openvla_libero_client.py": "a089d38f405a3dbfb12d94350968869f287fc17089d7e2d3cc6caf9ced2a0573",
+        "tools/run_feedback.py": "58c44b0f5b53f4c45b54e75465cbce78055a74f54ed4c48aaefba26e9ae5c74a"
+      },
+      "original_execution_adapter_sha256": {
+        "recipes/robotics/openvla-libero/serving/openvla_server.py": "d186c27c72624dd0f0541112e8c41680842217267a48fe99fcec0958053165f5",
+        "recipes/robotics/openvla-libero/evaluation/openvla_libero_client.py": "a089d38f405a3dbfb12d94350968869f287fc17089d7e2d3cc6caf9ced2a0573",
         "tools/run_feedback.py": "a9c25e8f1673989eae4551783f54534f9cac5f9183fba6ac0c125f46ab2ecb8b"
+      },
+      "relocation_review": {
+        "scope": "Repository path updates; native model calls and workload parameters retained",
+        "gpu_rerun": false
       }
     },
     "pi05-libero": {
@@ -114,9 +128,18 @@
         "local_policy_service_stopped": true
       },
       "adapter_sha256": {
-        "recipes/simulator/pi05_server.py": "d2c960e3d606186b8fadaa734b76c3132bf4f060f76bb650a3abff7b3aedf71d",
-        "recipes/simulator/pi05_libero_client.py": "2db0dd0338522eb103c2e62d92d32836474957cb38c2a3ece2f08d719cac5bf6",
+        "recipes/robotics/pi05-libero/serving/pi05_server.py": "d2c960e3d606186b8fadaa734b76c3132bf4f060f76bb650a3abff7b3aedf71d",
+        "recipes/robotics/pi05-libero/evaluation/pi05_libero_client.py": "2db0dd0338522eb103c2e62d92d32836474957cb38c2a3ece2f08d719cac5bf6",
+        "tools/run_feedback.py": "58c44b0f5b53f4c45b54e75465cbce78055a74f54ed4c48aaefba26e9ae5c74a"
+      },
+      "original_execution_adapter_sha256": {
+        "recipes/robotics/pi05-libero/serving/pi05_server.py": "d2c960e3d606186b8fadaa734b76c3132bf4f060f76bb650a3abff7b3aedf71d",
+        "recipes/robotics/pi05-libero/evaluation/pi05_libero_client.py": "2db0dd0338522eb103c2e62d92d32836474957cb38c2a3ece2f08d719cac5bf6",
         "tools/run_feedback.py": "a9c25e8f1673989eae4551783f54534f9cac5f9183fba6ac0c125f46ab2ecb8b"
+      },
+      "relocation_review": {
+        "scope": "Repository path updates; native model calls and workload parameters retained",
+        "gpu_rerun": false
       }
     }
   }

@@ -1,14 +1,14 @@
 {
   "policies": {
     "path": "components/policies",
-    "commit": "b98e0633e75b30c8e53bb86bf97c386cb9f7ac76"
+    "commit": "edc8d495119209f318ac0220844e3f5ae01014ce"
   },
   "simulators": {
     "path": "components/simulators",
-    "commit": "e2efad9b8789ed54e93cc2e668e5e683274d6af3"
+    "commit": "e8748df72cb4c237a8c3add41fc7c99cf0990d53"
   },
   "worldmodels": {
     "path": "components/worldmodels",
-    "commit": "c5b25b2be152e688a427bc27e5904a801da42695"
+    "commit": "d2e0c329391f53f5242b23fae03655340b162c77"
   }
 }

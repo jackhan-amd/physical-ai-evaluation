@@ -115,7 +115,7 @@ using the world-model component. The working root needs `sources/mile`,
 Use links to persistent model/data directories instead of copying payloads.
 
 ```bash
-"$POLICY_PYTHON" recipes/worldmodel/mile_native_loop.py \
+"$POLICY_PYTHON" recipes/driving/mile-rssm/evaluation/mile_native_loop.py \
   --work-root "$WORK_ROOT" --project "$PWD"
 ```
 

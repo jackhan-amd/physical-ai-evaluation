@@ -19,8 +19,8 @@ def main():
  client_env=dict(os.environ);client_env.update(ROCR_VISIBLE_DEVICES='-1',HIP_VISIBLE_DEVICES='-1',CUDA_VISIBLE_DEVICES='-1',MUJOCO_GL='osmesa',PYOPENGL_PLATFORM='osmesa',GALLIUM_DRIVER='llvmpipe',LIBERO_CONFIG_PATH=str(a.work_root/'config/libero'))
  if render_dir:client_env['LD_LIBRARY_PATH']=render_dir+os.pathsep+client_env.get('LD_LIBRARY_PATH','')
  prefix='openvla' if a.scenario=='openvla-libero' else 'pi05'
- server=[str(a.policy_python),str(ROOT/'recipes/simulator'/f'{prefix}_server.py'),'--source',str(a.policy_source),'--checkpoint',str(a.checkpoint),'--output',str(a.output),'--port',str(port)]
- client=[str(a.simulator_python),str(ROOT/'recipes/simulator'/f'{prefix}_libero_client.py'),'--libero-source',str(a.libero_source),'--output',str(a.output),'--port',str(port)]
+ server=[str(a.policy_python),str(ROOT/'recipes/robotics'/a.scenario/'serving'/f'{prefix}_server.py'),'--source',str(a.policy_source),'--checkpoint',str(a.checkpoint),'--output',str(a.output),'--port',str(port)]
+ client=[str(a.simulator_python),str(ROOT/'recipes/robotics'/a.scenario/'evaluation'/f'{prefix}_libero_client.py'),'--libero-source',str(a.libero_source),'--output',str(a.output),'--port',str(port)]
  if prefix=='openvla':client+=['--policy-source',str(a.policy_source),'--runtime-root',str(a.work_root)]
  else:client+=['--source',str(a.policy_source)]
  with (a.output/'server.log').open('w') as log:

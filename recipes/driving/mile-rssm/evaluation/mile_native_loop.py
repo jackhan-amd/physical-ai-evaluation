@@ -48,4 +48,4 @@ def audited(self,batch,*args,**kwargs):
  return observed,future
 Mile.observe_and_imagine=audited
 sys.argv=['mile_smoke.py',str(r)]
-runpy.run_path(str(a.project/'components/worldmodels/harness/mile_smoke.py'),run_name='__main__')
+runpy.run_path(str(a.project/'components/worldmodels/recipes/driving/mile/inference/mile_smoke.py'),run_name='__main__')
