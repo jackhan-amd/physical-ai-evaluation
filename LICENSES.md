@@ -17,3 +17,7 @@ checkpoint and dataset terms remain separate from ours.
 Adapters import native implementations from acquired checkouts. No checkpoint,
 dataset, simulator binary or Python environment is redistributed. Generated
 captures retain the applicable model and environment asset terms.
+
+## Optional Microduck integration
+
+The external [Microduck RL](https://github.com/pollen-robotics/microduck_rl) code is Apache-2.0; its designated mesh assets have separate [CC BY-NC-SA 4.0 terms](https://github.com/pollen-robotics/microduck_rl/blob/develop/LICENSE-MODELS.md). The recipe fetches the original project without copying its implementation or assets into this repository.

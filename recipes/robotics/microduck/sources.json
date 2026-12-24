@@ -1,0 +1,7 @@
+{
+  "microduck_rl": {
+    "url": "https://github.com/pollen-robotics/microduck_rl.git",
+    "branch": "develop",
+    "commit": "5cb94acc14fdaeca0e0e2b20e076b18761db0aaf"
+  }
+}
