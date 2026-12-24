@@ -1,4 +1,4 @@
-# Robotics policy feedback evaluation
+# Physical AI policy feedback evaluation
 
 Bounded feedback-loop checks on AMD Instinct GPUs. The repository connects a
 small set of known native examples in two categories:
