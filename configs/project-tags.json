@@ -1,0 +1,42 @@
+{
+  "projects": {
+    "openvla-libero": {
+      "kind": "integration",
+      "role": "feedback_example",
+      "domains": [
+        "robotics"
+      ],
+      "families": [
+        "vla"
+      ],
+      "physics": [],
+      "feedback": true
+    },
+    "pi05-libero": {
+      "kind": "integration",
+      "role": "feedback_example",
+      "domains": [
+        "robotics"
+      ],
+      "families": [
+        "vla",
+        "flow_matching_policy"
+      ],
+      "physics": [],
+      "feedback": true
+    },
+    "mile-rssm": {
+      "kind": "integration",
+      "role": "feedback_example",
+      "domains": [
+        "driving"
+      ],
+      "families": [
+        "world_model",
+        "latent_world_model"
+      ],
+      "physics": [],
+      "feedback": true
+    }
+  }
+}
