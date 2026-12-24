@@ -15,6 +15,10 @@ Use Python 3.12, mjlab 1.3.0 and Torch 2.9.1. Exact Microduck source is in
 [sources.json](sources.json). The independent
 [BAM recipe](../../../components/simulators/recipes/bam/README.md) records
 BAM, AMD Warp and AMD MuJoCo Warp sources and the numerical checks.
+The independent BAM control/torque arithmetic check passed on AMD Instinct;
+GPU physics and this robot training path remain pending. See the component
+[BAM verification](../../../components/simulators/configs/bam-verification.json).
+
 Its source-built Warp is 1.13.0+amd0; Microduck's native lock pins 1.12.0.
 The explicit resolver override selects this ROCm backend. It must be validated
 before claiming that the official training stack works on AMD.
