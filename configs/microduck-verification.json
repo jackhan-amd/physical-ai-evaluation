@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "task": "Mjlab-Velocity-Flat-MicroDuck",
+  "device_family": "AMD Instinct",
+  "backend": "Torch ROCm / HIP and AMD MuJoCo Warp",
+  "runtime": {
+    "python": "3.12.10",
+    "rocm_sdk": "7.2.1",
+    "blas": "rocBLAS selected through Torch preferred_blas_library(cublas)",
+    "graph_mode": "WP_HIP_GRAPH_ENABLE=1; native mjlab outer graphs",
+    "host_cpp_compiler": "GCC 14.4.0"
+  },
+  "configuration": {
+    "num_envs": 32,
+    "ppo_iterations": 2,
+    "seed": 42,
+    "steps_per_env_per_iteration": 24,
+    "timestep_s": 0.005,
+    "control_decimation": 4,
+    "actor_observation": 65,
+    "critic_observation": 80,
+    "actions": 15,
+    "agent": "../recipes/robotics/microduck/configs/agent.yaml",
+    "environment": "../recipes/robotics/microduck/configs/env.yaml",
+    "software": "../recipes/robotics/microduck/configs/software.json"
+  },
+  "sources": "../recipes/robotics/microduck/sources.json",
+  "compatibility": "../components/simulators/recipes/bam/compatibility.json",
+  "checks": {
+    "native_ppo_updates": "PASS",
+    "finite_losses": "PASS",
+    "finite_actor_and_critic": "PASS",
+    "changed_actor_weight_bias_tensors": 8,
+    "optimizer_state_present": true,
+    "official_checkpoint_reload": "PASS",
+    "official_normalized_onnx_export": "PASS",
+    "onnx_checker": "PASS",
+    "onnx_cpu_reference": {
+      "status": "PASS",
+      "input": [
+        1,
+        65
+      ],
+      "output": [
+        1,
+        15
+      ],
+      "input_kind": "synthetic zero observation"
+    }
+  },
+  "scope": "Bounded execution and checkpoint/export integrity. Gait convergence, real-robot behavior, task success, throughput and scaling were not evaluated. CPU ONNX is a deployment sanity check, not a GPU inference result.",
+  "adapters": {
+    "recipes/robotics/microduck/training/run_rocm.py": "270a953b3d7895f208dd344a3bd06a92850293de8479a9b5a8c6efa7d243d77c",
+    "recipes/robotics/microduck/evaluation/verify.py": "0a8ec3de7b4d5d52cf60bbc868b4511355a18f57863fa6f2ab59704dd0b5c897"
+  }
+}

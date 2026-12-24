@@ -12,5 +12,5 @@ if [ ! -d "$source_dir" ]; then
 fi
 test "$(git -C "$source_dir" rev-parse HEAD)" = 5cb94acc14fdaeca0e0e2b20e076b18761db0aaf
 test -z "$(git -C "$source_dir" status --porcelain)"
-"$uv" pip install --python "$py" --overrides "$BAM_WORK_ROOT/overrides.txt" -e "$source_dir"
+"$uv" pip install --python "$py" --no-sources --overrides "$BAM_WORK_ROOT/overrides.txt" -e "$source_dir"
 "$uv" pip freeze --python "$py" > "$MICRODUCK_WORK_ROOT/installed.txt"

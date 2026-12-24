@@ -61,8 +61,9 @@ run evidence; public smoke descriptions use AMD Instinct.
 Our orchestration uses [MIT](LICENSE). Component repositories and external
 model, simulator and dataset terms remain separate. See [LICENSES.md](LICENSES.md).
 
-## Microduck preparation
+## Microduck native training check
 
-[Native walking on ROCm](recipes/robotics/microduck/README.md) is under preparation.
-BAM actuator validation is tracked independently in the simulator component.
-This preparation is separate from the three accepted feedback checks.
+[Native walking on ROCm](recipes/robotics/microduck/README.md) completed a bounded
+GPU PPO update and official ONNX export check. BAM actuator and pendulum
+validation are tracked independently in the simulator component. This native
+training path is separate from the three feedback scenarios above.
