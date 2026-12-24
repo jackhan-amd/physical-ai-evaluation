@@ -1,9 +1,9 @@
 [submodule "components/policies"]
 	path = components/policies
-	url = https://github.com/jackhan-amd/robotics-policies.git
+	url = https://github.com/jackhan-amd/physical-ai-policies.git
 [submodule "components/simulators"]
 	path = components/simulators
-	url = https://github.com/jackhan-amd/robotics-simulators.git
+	url = https://github.com/jackhan-amd/physical-ai-simulators.git
 [submodule "components/worldmodels"]
 	path = components/worldmodels
-	url = https://github.com/jackhan-amd/robotics-worldmodels.git
+	url = https://github.com/jackhan-amd/physical-ai-worldmodels.git
