@@ -5,7 +5,7 @@
   },
   "simulators": {
     "path": "components/simulators",
-    "commit": "9a5b6751730ad43b77ff83f4d68532efbfa0e0f9"
+    "commit": "b86c9c518953e4edacf3cf4b9bc1a38273926df1"
   },
   "worldmodels": {
     "path": "components/worldmodels",
